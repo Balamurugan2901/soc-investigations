@@ -23,16 +23,27 @@ Each report documents one alert from start to finish: what triggered, what evide
 
 | # | Case | Alert Type | Verdict | MITRE Technique | Report |
 |---|------|-----------|---------|-----------------|--------|
-| 1 | [Case name] | [e.g. Phishing] | [True / False Positive] | [e.g. T1566.001] | [reports/case-01.md](reports/case-01.md) |
-| 2 | [Case name] | [e.g. Brute force] | [True / False Positive] | [e.g. T1110] | [reports/case-02.md](reports/case-02.md) |
-
-*(Add one row per completed case. Only list cases that have a finished report.)*
+| 1 | Spearphishing Attachment with Malicious Macro | Phishing / Malware | True Positive | T1566 | [reports/case-01.md](reports/case-01.md) |
+| 2 | SSH Brute Force Attack Followed by Successful Login | Brute Force | True Positive | T1110 | [reports/case-02.md](reports/case-02.md) |
+| 3 | Suspicious Encoded PowerShell Execution | Suspicious PowerShell | True Positive | T1059 | [reports/case-03.md](reports/case-03.md) |
+| 4 | Routine Administrative Vulnerability Scan Activity | Network Scanning | False Positive | T1046 | [reports/case-04.md](reports/case-04.md) |
+| 5 | Credential Harvesting Phishing Email with Spoofed Login Page | Phishing / Credential Harvesting | True Positive | T1566 | [reports/case-05.md](reports/case-05.md) |
+| 6 | Impossible Travel Cloud Login from Foreign IP | Impossible Travel / Account Takeover | True Positive | T1078 | [reports/case-06.md](reports/case-06.md) |
+| 7 | Malware Dropper Execution via Fake Software Update | Malware Dropper | True Positive | T1204 | [reports/case-07.md](reports/case-07.md) |
+| 8 | Outbound DNS Tunneling and C2 Beaconing | DNS Tunneling / C2 | True Positive | T1071 | [reports/case-08.md](reports/case-08.md) |
+| 9 | Authorized Scheduled PowerShell Inventory Script | Suspicious PowerShell | False Positive | T1059 | [reports/case-09.md](reports/case-09.md) |
+| 10 | Web Application SQL Injection Attempt in Access Logs | Web Attack / SQL Injection | True Positive | T1190 | [reports/case-10.md](reports/case-10.md) |
+| 11 | Suspicious Scheduled Task Created for Persistence | Persistence | True Positive | T1053 | [reports/case-11.md](reports/case-11.md) |
+| 12 | Authorized Penetration Test Triggering Port Scan Alert | Network Scanning | False Positive | T1046 | [reports/case-12.md](reports/case-12.md) |
+| 13 | USB Removable Media Policy Violation and Execution Attempt | USB Policy Violation | True Positive | T1091 | [reports/case-13.md](reports/case-13.md) |
+| 14 | Credential Dumping Attempt via LSASS Memory Access | Credential Dumping | True Positive | T1003 | [reports/case-14.md](reports/case-14.md) |
+| 15 | Automated Vulnerability Scanner Traffic on Web Server | Web Scanning | False Positive | T1595 | [reports/case-15.md](reports/case-15.md) |
 
 ## Summary
 
-- Total cases investigated: [number]
-- True positives: [number] | False positives: [number]
-- Alert categories covered: [e.g. phishing, brute force, malware, suspicious login]
+- Total cases investigated: 15
+- True positives: 11 | False positives: 4
+- Alert categories covered: phishing, brute force, suspicious PowerShell, network & web scanning, credential harvesting, impossible travel, malware dropper, DNS tunneling, SQL injection, persistence, USB policy violation, credential dumping
 
 ## Report template
 
